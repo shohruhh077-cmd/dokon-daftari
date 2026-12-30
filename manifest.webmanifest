@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Do‘kon Daftari",
+  "short_name": "Do‘kon Daftari",
+  "description": "Bolalar kiyimlari va o‘yinchoqlari do‘koni uchun offline hisob-kitob ilovasi",
+  "lang": "uz-UZ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6fb",
+  "theme_color": "#183b66",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
